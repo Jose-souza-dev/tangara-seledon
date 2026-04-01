@@ -1,0 +1,26 @@
+/* Exemplo com Open Sans */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+
+/* No início do seu arquivo CSS */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+
+/* Usando a fonte */
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.titulo {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 700;
+}
+
+*{margin: 0; padding: 0;}
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
